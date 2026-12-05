@@ -1,0 +1,32 @@
+
+# Betriebssysteme
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editoren und IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Build- und Cache-Dateien
+build/
+dist/
+out/
+.cache/
+__pycache__/
+*.py[cod]
+
+# Abhängigkeiten
+node_modules/
+vendor/
+
+# Umgebungsvariablen und Geheimnisse
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
